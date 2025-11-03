@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dropdown Search</title>
+</head>
+<body>
+    <input id="search-bar" type="text" placeholder="Search..." oninput="filterItems()">
+    <ul id="suggestions"></ul>
+    <script>
+        const items = ["Vanity Light", "LED Strip Light Dimmers & Controllers", "LED Vapor Light", "LED Pole Light", "LED Hexagon Accessories", "LED Wall Sconces", "LED Linear High Bay", "LED Fixture Accessories", "LED Step Light", "LED Solar Wall Pack", "LED Explosion Proof Jelly Jar Lights", "LED Cooler Tubes", "LED Hexagon Light", "LED Vanity Mirrors", "LED Shoebox Light", "Flushmount", "Floor Lamp", "LED Drivers & Power Supplies", "Ceiling Fan", "LED Flood Lights", "LED Filament Bulbs", "LED Strip Lights Weatherproof / Waterproof", "LED Flush Mount Fixtures", "LED Tubes Integrated", "LED Sign Tubes", "LED Panels", "Wall Smart Switch", "LED Solar Lights", "LED Wall Mounted Pendant", "LED Strip Lights Single Color", "LED Explosion Proof Street Lights", "LED Wall Pack", "Semi-Flushmount", "LED Under Cabinet Lights", "LED Explosion Proof Linear Light", "LED Downlights", "SHADE", "LED Troffers", "LED Strip Light", "LED Window Lights", "LED Spot Lights", "LED Up and Down Lights", "LED Explosion Proof Low Bay Light", "LED Strip Lights Multicolor / RGB", "Table Lamp", "Chandelier", "Accessories", "LED Exit Sign /Emergency Lights", "LED Track Light", "Pendant Light", "LED Explosion Proof Flood Lights", "LED Bulbs", "Wall Lamp", "LED Retrofit Kits", "LED Sport Light", "LED UFO High Bay", "Bathroom Exhaust Fan", "LED Work Light", "LED High bay", "LED Linear LED Light bars", "UV Lamp", "LED Modules & Sign Bars", "LED Explosion Proof UFO High Bay", "LED Tubes", "LED Grow Light", "LED Corn Bulb", "LED Cabinets Mirrors", "Connectors & Splitters", "LED Neon Flex", "LED Aluminium Profile / Housing", "LED Explosion Proof High Bay", "LED Canopy"]
+        const suggestions = document.getElementById("suggestions");
+
+        function filterItems() {
+            const query = document.getElementById("search-bar").value.toLowerCase();
+            suggestions.innerHTML = ""; // Clear previous suggestions
+            if (query) {
+                const filteredItems = items.filter(item => item.toLowerCase().includes(query));
+                filteredItems.forEach(item => {
+                    const li = document.createElement("li");
+                    li.textContent = item;
+                    li.onclick = () => selectItem(item);
+                    suggestions.appendChild(li);
+                });
+            }
+        }
+
+        function selectItem(item) {
+            document.getElementById("search-bar").value = item;
+            suggestions.innerHTML = "";
+        }
+    </script>
+
+
+</body>
+</html>

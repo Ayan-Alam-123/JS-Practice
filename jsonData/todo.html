@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo addEventListener</title>
+</head>
+<body>
+    <input type="text" id="todo">
+    <input type="submit" value="submit" id="btn">
+    <p id="msg"></p>
+    <script>
+        const myArr=[];    
+        const myBtn = document.getElementById('btn');
+        const myMsg= document.getElementById('msg')
+        myBtn.addEventListener('click', ()=>{
+            myMsg.innerHTML=" ";
+            const myVal = document.getElementById('todo').value;
+           if(myVal == ""){
+            myMsg.innerHTML="Please Enter the name"
+           }else{
+             myMsg.innerHTML=" ";
+           }
+           console.log("myValue", myVal)
+        })
+    </script>
+</body>
+</html>

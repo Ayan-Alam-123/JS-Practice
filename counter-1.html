@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter JS</title>
+</head>
+<style>
+    .container{
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding-top: 100px;
+}
+.row{
+    display: flex;
+    align-items: center;
+}
+.row button{
+    font-size: 20px;
+}
+</style>
+<body>
+    <div class="container">
+        <h1>Counter</h1>
+        <div class="row">
+                <button class="increase btn" id="inc-btn">+</button>
+                <!-- <div class="quantity" id="quant-1">0</div> -->
+                 <span id="quant-1">0</span>
+                <button class="decrease btn" id="dec-btn">-</button> 
+        </div>
+    </div>
+    <script>
+              let values = 0;
+               const my_btn = document.querySelectorAll('.btn');
+               const val = document.querySelector('#quant-1');
+               my_btn.forEach((e)=>{
+                e.addEventListener('click', (element)=>{
+                        const val_list=element.currentTarget.classList;
+                        if(val_list.contains('increase')){
+                            values++
+                        }else if(val_list.contains('decrease')){
+                            if(values > 0){
+                                values--;
+                                val.style.color="yellow"
+                            }
+                           
+                        }
+                        if(values> 0){
+                            val.style.color="green"
+                        }
+                        if(values<0){
+                            val.style.color="red"
+                        }
+                    
+                        val.textContent= values;
+                })
+               })
+    </script>
+</body>
+</html>

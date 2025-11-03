@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinity slider </title>
+</head>
+<style>
+    .container {
+    overflow: hidden;
+}
+    .container img {
+    width: 216px;
+    height: 113px;
+    margin: 0 10px;
+    animation: identifier 1s linear infinite;
+}
+    .row {
+    white-space: nowrap;
+    padding: 20px;
+}
+@keyframes identifier {
+    0% {
+        transform: translate(0);
+    
+}
+    100% {
+   transform: translate(calc(-100% - 1.5rem));
+}
+}
+
+
+</style>
+<body>
+    <div class="container">
+        <div class="row">
+            <img src="images/tubes.png" alt="">
+            <img src="images/tubes.png" alt="">
+            <img src="images/tubes.png" alt="">
+            <img src="images/tubes.png" alt="">
+            <img src="images/tubes.png" alt="">
+            <img src="images/tubes.png" alt="">
+            <img src="images/tubes.png" alt="">
+        </div>
+    </div>
+</body>
+</html>

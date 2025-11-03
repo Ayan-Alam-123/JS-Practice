@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter</title>
+    <style>
+            .container{
+                width: 100%;
+                max-width: 700px;
+                margin: 0 auto;
+                padding-top: 100px;
+                border: 2x solid red;
+            }
+            .btn{
+                border: 1px solid #000;
+                border-radius: 10px;
+                width: 65px;
+                text-align: center;
+                padding: 2px;
+                margin: 0 10px;
+                cursor: pointer;
+               
+            }
+            .counter{
+                font-size: 24px;
+                color: #000;
+                display: flex;
+            
+            }               
+            
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="counter">
+                <div class="btn plus">+</div>
+                <input type="number" value="0" id="value" readonly>
+                <div class="btn minus">-</div>
+            </div>
+        </div>
+    </div>
+   <script>
+    let values = 0;
+    var btns = document.querySelectorAll(".btn");
+    var val = document.querySelector("#value");
+
+    btns.forEach((btn) => {
+        btn.addEventListener("click", function(e) {
+            var styles = e.currentTarget.classList;
+            if (styles.contains('plus')) {
+                values++;
+            } else if (styles.contains('minus')) {
+                if (values > 0) {
+                    values--;
+                }
+            }
+            if(values > 0){
+            //    alert("fshdhrd")
+               val.style.color="red"
+                
+            }
+            if(values === 0){
+               alert("fshdhrd")
+               val.style.color="#000"
+               
+            }
+              val.value = values; 
+        });
+    });
+</script>
+
+</body>
+</html>

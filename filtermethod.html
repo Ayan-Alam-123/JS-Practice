@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Filter Method</title>
+</head>
+<body>
+    <h1>Filter Method</h1>
+    <div id="demo"></div>
+   <script>
+    // -------flter Methods
+    const newItem =[];
+    const newArr = document.getElementById('demo')
+     const MyNum = [1,2,3,4,5,6,7,8,9,10];
+     const newNum =MyNum.filter((num)=>{
+           return num>5;   
+     })
+        newItem.push(newNum)
+    //  console.log(newItem)
+     newArr.innerHTML =newItem;
+    //  -----map () method
+    // const myMapNum =MyNum.map((mapNum)=>{
+    //     return mapNum * 2;
+        
+    // }).filter((fNum)=>{
+    //     return fNum > 6
+    // }).map()
+    // console.log(myMapNum)
+    // ---------reduce() method---
+    // const redFun= [1,2,3]
+    // const reduVal = MyNum.reduce((acc, currval)=>{
+    //         return acc+currval;
+    // },1)
+    // console.log("reduVal", reduVal)
+  
+    // const myArr= [1,2,3,4,5,6,7,8,9]
+    // const filterArr = myArr.filter((e)=>{
+    //                 return e > 5;
+    // })
+    // console.log(filterArr)
+//     const products = [
+//   { id: 1, name: "Laptop", price: 999.99, inStock: true },
+//   { id: 2, name: "Mouse", price: 19.99, inStock: false },
+//   { id: 3, name: "Keyboard", price: 49.99, inStock: true },
+//   { id: 4, name: "Monitor", price: 199.99, inStock: true },
+//   { id: 5, name: "Headphones", price: 79.99, inStock: false }
+// ];
+//  const myPro = products.filter((e)=>{
+//     return  e.name == "Mouse" ||  e.price >= 50; 
+//  })
+//  console.log(myPro)
+// --------- reduce Method()-------
+const reduceVal= [1,2,3];
+const myRedu =reduceVal.reduce((acc, crrVal)=>{
+    console.log(`acc: ${acc} crruVal: ${crrVal}`)
+            return acc + crrVal;
+},1)
+console.log(myRedu)
+   </script>
+</body>
+</html>

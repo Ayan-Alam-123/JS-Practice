@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinity Slider</title>
+</head>
+<style>
+    .infinity-slider-header{
+        font-size: 30px;
+        font-weight: 500;
+        margin: 0;
+        padding-top: 50px;
+        text-align: center;
+        padding-bottom: 50px;
+        font-family: sans-serif;
+    }
+    .slider-items{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        animation: 10s slider infinite linear;
+    }
+    .infinity-slider-container{
+        display: flex;
+        justify-content: space-between;
+        border: 2px solid #000;
+        overflow: hidden;
+        width: 900px;
+        margin: 0 auto;
+        position: relative;
+    }
+    .infinity-slider-container::after,
+    .infinity-slider-container::before {
+    background: linear-gradient(to right, white 0%, rgba(255, 255, 255, 0) 100%);
+    content: "";
+    height: 150px;
+    position: absolute;
+    width: 164px;
+    z-index: 2
+    }
+    .infinity-slider-container::before{
+        left: 0;
+        top: 0;
+    }
+    .infinity-slider-container::after{
+        right: 0;
+    top: 0;
+    transform: rotateZ(180deg);
+    }
+    .slides{
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 30px;
+    color: red;
+    width: 115px;
+    background: yellow;
+    margin: 10px;
+    text-align: center;
+    padding: 50px;
+}
+    @keyframes slider{
+        0%{
+                transform: translateX(-0%);
+        }
+        100%{
+            transform: translateX(-100%);
+        }
+    }
+    .main-box{
+        border: 2px solid red;
+        width: 400px;
+        height: 400px;
+        margin: 0 auto;
+        margin-top: 100px;
+    }
+    .box{
+        border: 2px solid green;
+        width: 50px;
+        height: 50px;
+        /* transform: translateY(200px); */
+        /* margin: 20px; */
+        border-radius: 50%;
+        animation: 2s slide linear ;
+         
+    }
+    @keyframes slide{
+        0%{
+            transform: translate(0px, 0px);
+        }
+        25%{
+             transform: translate(346px, 0);    
+            
+        }
+        50%{
+            transform: translate(346px, 346px);
+        }
+        75%{
+            transform: translate(-0px, 346px);
+        }
+        100%{
+            transform: translate(0px, 0px);
+        }
+    }
+</style>
+<body>
+    <h1 class="infinity-slider-header">Infinity Slider</h1>
+    <div class="infinity-slider-container">
+        <div class="slider-items">
+            <div class="slides">hello1</div>
+            <div class="slides">hello2</div>
+            <div class="slides">hello3</div>
+            <div class="slides">hello4</div>
+            <div class="slides">hello5</div>
+            <div class="slides">hello6</div>
+            <div class="slides">hello7</div>
+        </div>
+        <div class="slider-items">
+            <div class="slides">hello8</div>
+            <div class="slides">hello9</div>
+            <div class="slides">hello10</div>
+            <div class="slides">hello11</div>
+            <div class="slides">hello12</div>
+            <div class="slides">hello13</div>
+            <div class="slides">hello14</div>
+        </div>
+        <div class="slider-items">
+            <div class="slides">hello15</div>
+            <div class="slides">hello16</div>
+            <div class="slides">hello17</div>
+            <div class="slides">hello18</div>
+            <div class="slides">hello19</div>
+            <div class="slides">hello20</div>
+            <div class="slides">hello21</div>
+        </div>
+    </div>
+<!-- Animation Using the CSS -->
+ <div class="main-box">
+    <div class="box">
+
+    </div>
+ </div>
+
+
+</body>
+</html>

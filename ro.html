@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blink Effect</title>
+    <style>
+        * {
+            margin: 10px;
+            padding: 1px;
+            background-color: teal;
+            justify-content: center;
+        }
+        .container {
+            background-color: white;
+            box-shadow: 0 0 15px;
+            border-radius: 15px;
+        }
+        
+        .h1-code {
+            background-color: white;
+            box-shadow: 0 0 15px teal;
+            text-shadow: 0 0 35px;
+            border-radius: 15px;
+            font-size: 88px;
+            color: white;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+        }
+        
+    
+        .blink {
+            opacity: 1;
+            animation: blink 0.9s infinite;
+            border-radius: 0 25px 0 35px;
+        }
+        @keyframes blink {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="h1-code" id="flicker-text">
+    </div>
+</div>
+    
+<script>
+    // Split the text into individual characters
+    const text = "LEDMyPlace!";
+    const flickerContainer = document.getElementById("flicker-text");
+
+    // Iterate over each letter and wrap it in a span
+    text.split("").forEach((letter, index) => {
+        const span = document.createElement("span");
+        span.textContent = letter;
+
+        // Assign random delay and speed for the flicker effect
+        const randomDelay = Math.random() * 1; // random delay between 0 and 2s
+        const randomDuration = 1.2 + Math.random(); // random duration between 0.3s and 1.3s
+        span.style.animationDelay = randomDelay + "s";
+        span.style.animationDuration = randomDuration + "s";
+        span.classList.add("blink");
+
+        // Append the span to the flicker container
+        flickerContainer.appendChild(span);
+    });
+</script>
+</body>
+</html>

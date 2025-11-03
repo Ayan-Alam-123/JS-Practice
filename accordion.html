@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accordion</title>
+  </head>
+  <style>
+    .accordion-item .accordion-content {
+      display: none;
+    }
+    .accordion-item.active .accordion-content {
+      display: block;
+    }
+  </style>
+  <body>
+    <h1>Accordion</h1>
+    <div class="accordion">
+      <div class="accordion-item">
+        <div class="accordion-title">Accordion Item 1</div>
+        <div class="accordion-content">
+          <p>Content for Accordion Item 1</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-title">Accordion Item 2</div>
+        <div class="accordion-content">
+          <p>Content for Accordion Item 2</p>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <div class="accordion-title">Accordion Item 3</div>
+        <div class="accordion-content">
+          <p>Content for Accordion Item 3</p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const mBtn = document.querySelectorAll(".accordion-item");
+      mBtn.forEach((item) => {
+        const myBtn = item.querySelector(".accordion-title");
+
+        myBtn.addEventListener("click", (e) => {
+          mBtn.forEach((addbtn) => {
+            console.log(addbtn);
+            if (addbtn != item) {
+              addbtn.classList.remove("active");
+            }
+          });
+          item.classList.toggle("active");
+        });
+      });
+    </script>
+    <!-- <script>
+            const accItem = document.querySelectorAll('.accordion-item');
+            console.log("helloo", accItem);
+            accItem.forEach(item =>{
+               const aItem = item.querySelector('.accordion-title');
+                aItem.addEventListener('click', ()=>{
+                    accItem.forEach(oItem=>{
+                        if(oItem !== item){
+                            oItem.classList.remove('active');
+                        }
+                    })
+                    item.classList.toggle('active');
+                })
+            })
+        </script> -->
+  </body>
+</html>

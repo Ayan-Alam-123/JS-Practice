@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Geeky Shows Tutorial Video</title>
+  </head>
+  <style>
+    #one {
+      width: 700px;
+      height: 700px;
+      background-color: red;
+    }
+    #two {
+      width: 600px;
+      height: 600px;
+      background-color: yellow;
+    }
+    #three-event {
+      width: 500px;
+      height: 500px;
+      background-color: pink;
+    }
+    #four-event {
+      width: 400px;
+      height: 400px;
+      background-color: magenta;
+    }
+  </style>
+  <body>
+    <h1 style="text-align: center; padding-top: 100px">
+      Geeky Shows Tutorial Video JS Dom
+    </h1>
+    <div class="item">
+      <ul class="list" id="list-item">
+        <li class="demo">Demo-1</li>
+        <li id="ref">Demo-2</li>
+        <li>Demo-3</li>
+        <li id="ff">Demo-4</li>
+      </ul>
+    </div>
+    <div id="clone">
+      <ul id="clone-item" class="myclass1">
+        <li>test Cases-1</li>
+        <li>test Cases-2</li>
+        <li>test Cases-3</li>
+        <li>test Cases-4</li>
+        <li>test Cases-5</li>
+      </ul>
+    </div>
+    <div class="event-js">
+      <div class="btn-test-1">Click me</div>
+      <div id="btn_test_1">Click here</div>
+    </div>
+
+    <div id="one">
+      one
+      <div id="two">
+        two
+        <div id="three-event">
+          three
+          <div id="four-event">four</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      //  child node and children - 25
+      // const child_element = document.getElementById("list-item");
+      // console.log(child_element);
+      // const acc_child_ele = child_element.children[1];
+      // const child_len = child_element.children.length
+
+      // for(let i=0; i<child_len; i++ ){
+      //     console.log(child_element.children[i])
+      // }
+      // console.log(child_len)
+      // Append Elemnt and Content using the JS
+      // const check = document.getElementById('list-item');
+      // const check_1= document.getElementsByClassName('demo');
+      // // console.log(check);
+      // // console.log(check_1);
+      // const c_element =document.createElement("h1")
+      // const c_text = document.createTextNode("Hello world this is first data Append")
+      // c_element.appendChild(c_text)
+      // // console.log(c_element);
+      // const frag_content = document.createDocumentFragment();
+      //  const put_data= frag_content.appendChild(c_element)
+      // console.log(frag_content)
+      // const appnd = document.getElementById('list-item');
+      // appnd.appendChild(put_data)
+      // console.log(appnd)
+      //    insertBefore Method  using the JS    : means insert the element where you are set.
+      // const insert = document.getElementById("list-item");
+      // console.log(insert)
+      // const c_ele = document.createElement("li");
+      // const c_txt = document.createTextNode("Hello this is insertBefore Element Method")
+      //  c_ele.appendChild(c_txt);
+      // console.log(c_ele);
+      // const list_item =document.getElementsByClassName("list");
+      // const ref_n = document.getElementById("ff")
+      // insert.insertBefore(c_ele, ref_n);
+      // console.log(insert)
+      // ------innerHTMl js- 45---------------
+      //  -----How to copy node js- 49
+      // const clone_1 = document.getElementById("list-item")
+      // console.log(clone_1);
+      // const duplicate_cl = clone_1.cloneNode(false)
+      // const app_end = document.getElementById("clone")
+      // app_end.appendChild(clone_1)
+      // console.log(app_end)
+      // const remove_m = document.getElementById("list-item");
+      // const remove_child = remove_m.removeChild(remove_m);
+      // console.log(remove_child);
+      // const remove_child = document.getElementById('clone-item');
+      // const rem_child_item = remove_child.removeChild(remove_child.children[3])
+      // console.log(rem_child_item)
+      // -------------------------------Replace method
+
+      // const replace_child = document.getElementById('clone-item')
+      // const create_item = document.createElement("li");
+      //  create_item.textContent= "hello"
+      //  console.log(create_item)
+      // const replace_item_result = replace_child.replaceChild(create_item, replace_child.children[4]);
+      // console.log(replace_item_result)
+      // const child_length = document.getElementById('clone-item');
+      // const length_result = child_length.firstChild.length;
+      // console.log(length_result)
+
+      //  classlist(69) method js
+
+      // const set_attri = document.getElementById("clone-item");
+      // const add_cls = set_attri.classList;
+      // const contains_cls= add_cls.contains("myclass2")
+
+      // console.log(contains_cls)
+
+      //    JS Events (87)
+
+      // const event_test = document.getElementsByClassName("btn-test-1");
+      //     const event_test_1 = document.getElementById('btn_test_1')
+      //    event_test_1.onclick = function(){
+      //     alert('check event')
+      //    }
+      //  addEventListener JS (87)
+      // const ad_event = document.getElementById("btn_test_1");
+      //  const check = document.querySelector(".btn-test-1");
+      //  check.addEventListener('mouseover', function(){
+      //     alert("test the AddeventListener")
+      // })
+      // --------------Remove Event Listener()---------
+      // function removeEvent(){
+      //     alert("hello this is remove Evenrt")
+      // }
+      // const remove_event = document.getElementById('btn_test_1');
+      // remove_event.addEventListener("click", removeEvent, true)
+      // // remove event Method
+      // remove_event.removeEventListener("click", removeEvent, true)
+      // --------------------Event Object(90)
+      //    const event_object = document.getElementById('btn_test_1')
+      //    event_object.addEventListener("click", (e)=>{console.log(e)})
+
+      // -------------------------Target and CurrentTarget Method (91)
+      // const event_one = document.getElementById('one');
+      // const event_two = document.getElementById('two');
+      // const event_threes = document.getElementById('three-event');
+      // const event_four = document.getElementById('four-event');
+      // function event_One(e){
+      //     this.style.backgroundColor ="black"
+      // }
+      // function event_Two(e){
+      //     this.style.backgroundColor ="green"
+
+      // }
+      // function event_Three(e){
+      //     this.style.backgroundColor ="blue"
+      // }
+      // function event_Four(e){
+      //     this.style.backgroundColor ="white"
+
+      // }
+      // event_one.addEventListener("click", event_One, false )
+      //     event_two.addEventListener("click", event_Two, false )
+      //     event_threes.addEventListener("click", event_Three, false )
+      //     event_four.addEventListener("click", event_Four, false )
+      //  const event_one_1 = document.getElementById('one');
+      //  function che(e){
+      //     this.style.backgroundColor="blue"
+      //  }
+      //  event_one_1.addEventListener("click", che, false)
+
+      //  Scrolling window -------(105)
+      // scrollTo(),
+      // scrollBy()
+      //------------------- setTimeout method-----------------
+    </script>
+  </body>
+</html>

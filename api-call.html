@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Call</title>
+  </head>
+  <body>
+    <h1 style="text-align: center">API Call Uisng the Fetch Method</h1>
+    <div id="demo">
+      <ul id="ul"></ul>
+    </div>
+    <script>
+      // let getURL="https://fakestoreapi.com/products";
+      // fetch(getURL).then((response)=>{
+      //         let resJ=response.json();
+      //         console.log(resJ)
+
+      // }).catch((error)=>{
+      //     console.log(error)
+      // })
+
+      // let myApi ="https://jsonplaceholder.typicode.com/users";
+      // fetch(myApi).then(function(res){
+      //             return(res.json())
+      // }).then(function(data){
+      //         console.log(data);
+      // })
+      // Final----
+      //  let myApi="https://jsonplaceholder.typicode.com/users";
+      //  let ulElement = document.getElementById('ul');
+      //  fetch(myApi).then((response)=>{
+      //     return(response.json())
+      //  }).then((data)=>{
+      //     // console.log(data)
+      //   data.forEach(element => {
+      //     console.log("myele",element)
+      //     let createElement = document.createElement("li");
+      //     createElement.innerHTML=`${element.name} - ${element.email}- ${element.age}`
+      //     createElement.style.color="red";
+      //     ulElement.appendChild(createElement)
+      //   });
+      //  }).catch((error)=>{
+      //     console.log(error)
+      //  })
+
+      // -------API POST() method-----JS
+      // let myApi="https://jsonplaceholder.typicode.com/users";
+      // let myObj={
+      //     name: "ayan",
+      //     age:26,
+      //     email:"alamayan393@gmail.com"
+      // };
+      // fetch(myApi,{
+      //     method:'POST',
+      //     body:JSON.stringify(myObj),
+      //     headers:{
+      //         'content-type':'application/json',
+      //     },
+      // }).then((response)=>{
+      //     return(response.json())
+      // }).then((data)=>{
+      //     console.log(data)
+      // })
+      // -------API PUT() method-----JS
+      //    let myApi="https://jsonplaceholder.typicode.com/users/1";
+      //    let myUpdateObj={
+      //     name:'asad',
+      //     age:26,
+      //     email:"alamayan393@gmail.com",
+      //    };
+      //    fetch(myApi,{
+      //     method:'PUT',
+      //     body:JSON.stringify(myUpdateObj),
+      //     headers:{
+      //         'content-type':'application/json',
+      //     },
+      //    }).then((response)=>{
+      //         return(response.json())
+      //    }).then((data)=>{
+      //     console.log(data)
+      //    })
+      // ----------------------API Call methods practice------------------
+
+      const mytext = "https://jsonplaceholder.typicode.com/users";
+      
+    </script>
+  </body>
+</html>

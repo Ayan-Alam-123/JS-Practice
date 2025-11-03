@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button Style on Hover</title>
+</head>
+<style>
+    .btn{
+        cursor: url('./cursor.png')20 20, auto !important;  
+    }
+    .main-title{
+        cursor: url('https://www.hauntedhappenings.org/wp-content/themes/hauntedhappenings/img/bg/footer-1.jpg') 20 20, auto !important;
+        /* cursor: pointer;   */
+    }
+</style>
+<body>
+    <div id="btn">
+        <button class="btns-1">Hover 1</button>
+    </div>
+    <script>
+        const my_btn_1 = document.getElementById('btn');
+        const my_btns_2 = document.querySelector('.btns-1')
+        my_btn_1.addEventListener('click',()=>{
+            my_btns_2.classList.toggle('demo')
+            
+        })
+
+        
+    </script>
+</body>
+</html>

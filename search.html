@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search</title>
+</head>
+<body>
+    <h1>Search item from the Array</h1>
+    <input type="text" id="searchInput" placeholder="Search for an item...">
+    <button onclick="searchItem()">Search</button>
+    <p id="result"></p>
+<script>
+const items = ["Apple", "Banana", "Orange", "Mango", "Pineapple", "Grapes"];
+function searchItem() {
+    // Get the search query from the input field
+    const searchQuery = document.getElementById("searchInput").value.trim().toLowerCase();
+
+    const foundItem = items.find(item => item.toLowerCase() === searchQuery);
+
+    // Display the result
+    const resultElement = document.getElementById("result");
+    if (foundItem) {
+        resultElement.textContent = `Item found: ${foundItem}`;
+    } else {
+        resultElement.textContent = "Item not found.";
+    }
+}
+</script>
+</body>
+</html>

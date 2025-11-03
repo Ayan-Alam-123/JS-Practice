@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinite Slider</title>
+    <style>
+        .infinity-slider-container {
+            white-space: nowrap;
+            overflow: hidden;
+            position: relative;
+            width: 100%;
+        }
+        
+        .slider-items {
+            display: inline-flex;
+            animation: slide 2s linear infinite;
+        }
+        
+        .slide {
+            display: inline-block;
+            width: 200px; /* Adjust based on your needs */
+            margin: 0 10px;
+            flex-shrink: 0;
+        }
+        
+        .slide img {
+            width: 100%;
+            height: 100px;
+            object-fit: contain;
+        }
+        
+        @keyframes slide {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+        
+        /* Pause animation on hover */
+        .slider-items:hover {
+            animation-play-state: paused;
+        }
+    </style>
+</head>
+<body>
+    <div class="infinity-slider-container">
+        <div class="slider-items">
+            <!-- Original set -->
+            <div class="slide">
+                <img src="https://www.ledmyplace.com/cdn/shop/files/image_2022_05_10T15_21_06_681Z_x76.png" alt="Slide 1">
+                <span>1</span>
+            </div>
+            <div class="slide">
+                <img src="https://www.ledmyplace.com/cdn/shop/files/image_2022_05_10T15_21_15_892Z_x76.png" alt="Slide 2">
+                <span>2</span>
+            </div>
+            <div class="slide">
+                <img src="https://www.ledmyplace.com/cdn/shop/files/image_2022_05_10T15_21_15_892Z_x76.png" alt="Slide 3">
+                <span>3</span>
+            </div>
+            <div class="slide">
+                <img src="https://www.ledmyplace.com/cdn/shop/files/image_2022_05_10T15_21_15_892Z_x76.png" alt="Slide 4">
+                <span>4</span>
+            </div>
+            <div class="slide">
+                <img src="https://www.ledmyplace.com/cdn/shop/files/image_2022_05_10T15_21_15_892Z_x76.png" alt="Slide 5">
+                <span>5</span>
+            </div>
+            <div class="slide">
+                <img src="https://www.ledmyplace.com/cdn/shop/files/image_2022_05_10T15_21_15_892Z_x76.png" alt="Slide 6">
+                <span>23r523</span>
+            </div>
+            
+            <!-- Duplicated set for seamless looping -->
+            <div class="slide">
+                <img src="https://www.ledmyplace.com/cdn/shop/files/image_2022_05_10T15_21_06_681Z_x76.png" alt="Slide 1">
+                <span>1</span>
+            </div>
+            <div class="slide">
+                <img src="https://www.ledmyplace.com/cdn/shop/files/image_2022_05_10T15_21_15_892Z_x76.png" alt="Slide 2">
+                <span>2</span>
+            </div>
+            <div class="slide">
+                <img src="https://www.ledmyplace.com/cdn/shop/files/image_2022_05_10T15_21_15_892Z_x76.png" alt="Slide 3">
+                <span>3</span>
+            </div>
+            <div class="slide">
+                <img src="https://www.ledmyplace.com/cdn/shop/files/image_2022_05_10T15_21_15_892Z_x76.png" alt="Slide 4">
+                <span>4</span>
+            </div>
+            <div class="slide">
+                <img src="https://www.ledmyplace.com/cdn/shop/files/image_2022_05_10T15_21_15_892Z_x76.png" alt="Slide 5">
+                <span>5</span>
+            </div>
+            <div class="slide">
+                <img src="https://www.ledmyplace.com/cdn/shop/files/image_2022_05_10T15_21_15_892Z_x76.png" alt="Slide 6">
+                <span>1212</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data Fetch</title>
+  </head>
+  <body>
+    <h1>Product Data Fetch</h1>
+    <div class="container">
+      <div id="demo"></div>
+    </div>
+    <script>
+      const myProductData = "https://dummyjson.com/products/";
+
+      // fetch(myProductData).then((resp)=>{
+      //    return(resp.json());
+      // }).then((data)=>{
+      //     // console.log(data)
+      //     let myData=data.products;
+      //     myData.forEach(element => {
+      //         const myArrImg =[];
+      //         myArrImg.push(element.images[0]);
+      //         myArrImg.forEach(ele=>{
+      //         let myImg=document.createElement('div');
+      //         myImg.innerHTML=`<div>
+      //                     <img src="${ele}" width="300" />
+      //                     </div>`
+
+      //         document.getElementById('demo').appendChild(myImg);
+
+      //     })
+      //     })
+
+      // }).catch((error)=>{
+      //     console.log(error)
+      // })
+      fetch("https://dummyjson.com/products/", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          title: "Ayan's Test Product",
+          description: "This is just a dummy test",
+          price: 199,
+          category: "smartphones",
+        }),
+      })
+        .then((resp) => {
+          return resp.json();
+        })
+        .then((data) => {
+          console.log(data);
+        })
+        .catch((error) => {
+          console.log("error", error);
+        });
+    </script>
+  </body>
+</html>

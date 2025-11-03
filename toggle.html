@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggole</title>
+</head>
+<body>
+    <h1>Toggle Element </h1>
+    <div id="toggle">click
+    <!-- <h1 class="para">Toggle Element </h1> -->
+    <div id="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime aliquid fugiat culpa tenetur ad sequi quae numquam, sed accusantium neque labore iure est magni odit ipsum eum eos veritatis? Modi enim aperiam aliquid voluptatem ab fugiat animi
+         repudiandae porro aspernatur accusantium laborum, nisi, perspiciatis optio quis amet cupiditate eaque doloremque.</div>
+</div>
+<div  id="demo"></div>
+<div class="set-attribute">set attribute</div>
+<script>
+  let setData=document.querySelector('#demo');
+  let setAtt=document.querySelector('.set-attribute');
+  let create=document.createElement('p');
+  let text=document.createTextNode('adwgsdgsd');
+  create.setAttribute('class','hell');
+  create.appendChild(text);
+  setAtt.addEventListener('click',function(){
+    setData.setAttribute('class','hell');
+  })
+</script>
+
+         <script>
+            const toggleElemnt = document.getElementById('toggle');
+            toggleElemnt.addEventListener('click', function(){
+                // const paraElemnt = document.getElementById('para');
+                toggleElemnt.classList.toggle('active')
+            })
+         </script>
+</body>
+</html>

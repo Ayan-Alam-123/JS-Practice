@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Read More Example</title>
+    <style>
+        .more-content {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="pro-desc">
+        <h2>Description</h2>
+            <div class="pro-description">These lights are best suited for retrofit or newly entered construction applications in residential, commercial, and industrial facilities. Our in-house manufactured <a data-cke-saved-href="https://www.ledmyplace.com/collections/led-pole-lights" href="https://www.ledmyplace.com/collections/led-pole-lights" title="LED Pole Light" data-mce-fragment="1" data-mce-href="https://www.ledmyplace.com/collections/led-pole-lights"><strong data-mce-fragment="1">LED Pole Lights</strong></a> are UL/DLC listed, suitable for wet locations, and are IP65 rated. LEDmyplace shoe-box lights consumes 80% lesser ...</div>
+            <div class="pro-description-1">These lights are best suited for retrofit or newly entered construction applications in residential, commercial, and industrial facilities. Our in-house manufactured <a data-cke-saved-href="https://www.ledmyplace.com/collections/led-pole-lights" href="https://www.ledmyplace.com/collections/led-pole-lights" title="LED Pole Light" data-mce-fragment="1" data-mce-href="https://www.ledmyplace.com/collections/led-pole-lights"><strong data-mce-fragment="1">LED Pole Lights</strong></a> are UL/DLC listed, suitable for wet locations, and are IP65 rated. LEDmyplace shoe-box lights consumes 80% lesser energy than metal halide or high pressure sodium lights and put out a much nicer light, available in a variety of color temperatures. Our LED shoebox lights feature an attractive modern/minimalist design and utilize high-power LEDs, for the ultimate in energy-efficient and aesthetically pleasing light.</div>
+            <div class="pro-desc-read-btn">Read More</div>
+          </div>
+    <script>
+       const readMoreBtn = document.querySelector('.pro-desc-read-btn')
+       const readMoreD = document.querySelector('.pro-desc')
+                readMoreBtn.addEventListener('click', function(){
+                    readMoreD.classList.toggle("read-desc")
+                    if(readMoreD.classList.contains('active')){
+                        readMoreBtn.textContent  ="Read Less"
+                    }else{
+                        readMoreBtn.textContent  ="Read More"
+                    }
+                    
+                })
+    </script>
+</body>
+</html>

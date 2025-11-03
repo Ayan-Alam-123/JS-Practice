@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center;border: 2px solid #000;">My Crud Operation</h1>
+    <input type="text" id="myname">
+    <input type="submit" id="mybtn">
+    <div id="mesg"></div>
+    <div id="root"></div>
+     <script>
+        // localStorage.clear()
+        let id="no";
+        // printData()
+    let myBtn=document.getElementById('mybtn');
+    myBtn.addEventListener('click', ()=>{
+        let myName=document.getElementById('myname').value;
+        if(myName==""){
+            let myMsg=document.getElementById('mesg').innerHTML="Please Enter Your Name";
+        }else{
+            if(id=="no"){
+                let myDatastore=JSON.parse(localStorage.getItem('crud'));
+                if(myDatastore==null){
+                    let storeData=[myName];
+                    localStorage.setItem('crud',JSON.stringify(storeData));    
+                }else{
+                    myDatastore.push(myName);
+                    localStorage.setItem('crud',JSON.stringify(myDatastore));   
+                }
+                let myMsg=document.getElementById('mesg').innerHTML="Data added";
+               document.getElementById('myname').value="";
+            }
+        }
+       
+    });
+    // function printData(){
+    //     let myDatastore=JSON.parse(localStorage.getItem('crud'));
+    //     // console.log(myDatastore)
+    //     if(myDatastore!==null){
+    //         let myDataPrint=document.getElementById('root');
+    //          myDatastore.forEach(element, index => {
+    //         console.log("ele", element, "ind", index)
+    //     });
+    //     }
+       
+    // }
+
+
+     </script>
+</body>
+</html>

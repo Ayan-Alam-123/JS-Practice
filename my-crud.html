@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+    display: block;
+    margin: 150px auto;
+    width: 100%;
+    max-width: 600px;
+}
+    </style>
+</head>
+<body>
+    <h1>My Crud Operation</h1>
+    <input type="text" id="name" >
+    <input type="submit" value="Submit" name="" id="btn"  onclick="manageData()">
+    <div  id="msg"></div> 
+    <table border="1" style="padding: 2px; margin-top: 20px;">
+        <thead>
+            <tr>
+                <td>S.No</td>
+                <td>Name</td>
+                <td>Action  </td>
+            </tr>
+        </thead>
+        <tbody id="root">
+
+        </tbody>
+    </table>
+    <script>
+   let  id = "";
+   selectData();
+   function manageData(){
+            document.getElementById('msg').innerHTML= "";
+            let name = document.getElementById('name').value;
+            if(name==""){
+                document.getElementById('msg').innerHTML= "Please enter your name";
+            }else{
+                if(id==""){
+                        let arr = JSON.parse(localStorage.getItem('crud'));     // check the data is  available or not in local storage         
+                        if(arr==null){
+                            let data =[name];
+                            localStorage.setItem('crud', JSON.stringify(data));
+                        }else{
+                            arr.push(name);
+                            localStorage.setItem('crud',JSON.stringify(arr))
+                        }
+                       
+                        document.getElementById('msg').innerHTML="data added";
+                }else{
+                    
+                    let arr = JSON.parse(localStorage.getItem('crud'));
+                    arr[id]=name;
+                    localStorage.setItem("crud",JSON.stringify(arr));
+                    document.getElementById('msg').innerHTML="data updated";
+                }
+                document.getElementById('name').value="";
+                selectData();
+            }
+   }
+   function selectData(){
+    let arr = JSON.parse(localStorage.getItem('crud'));
+    if(arr!=null){
+        let html='';
+        let sno=1;
+        sno++;
+        for(let k in arr){
+        html=html+`<tr><td>${k}</td><td>${arr[k]}</td><td><a href="javascript:void(0)" onclick="deleteData(${k})">delete</a></td>
+            <td><a href="javascript:void(0)" onclick="editData(${k})">EDIT</a></td>
+            </tr>`;
+    }
+    document.getElementById('root').innerHTML=html;
+    }
+   }
+   function deleteData(rid){
+            let arr = JSON.parse(localStorage.getItem('crud'));
+            arr.splice(rid,1);
+            localStorage.setItem("crud",JSON.stringify(arr));
+            selectData()
+   }
+   function editData(rid){
+    id=rid;
+    let arr = JSON.parse(localStorage.getItem('crud'));
+    document.getElementById('name').value=arr[rid]
+}     
+    </script>
+</body>
+</html>

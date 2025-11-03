@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>text Animation</title>
+</head>
+<style>
+    .iJnYYS {
+        position: absolute;
+    width: 100%;
+    top: 17px;
+    left: 20px;
+    height: 100%;
+    overflow: hidden;
+}
+.iJnYYS #animationText-1 {
+    animation-delay: 0ms;
+}
+.iJnYYS #animationText-2 {
+    animation-delay: 1500ms;
+}
+.iJnYYS #animationText-3 {
+    animation-delay: 3000ms;
+}
+.iJnYYS #animationText-4 {
+    animation-delay: 4500ms;
+}
+.iJnYYS #animationText-5 {
+    animation-delay: 6000ms;
+}
+.iJnYYS #animationText-7 {
+    animation-delay: 7500ms;
+}
+.iJnYYS #animationText-8 {
+    animation-delay: 9000ms;
+}
+.iJnYYS #animationText-9 {
+    animation-delay: 1050ms;
+}
+.bdBtSc {
+    position: absolute;
+    top: 100%;
+    left: 0px;
+    animation: 15000ms ease 0s infinite  cbWWSx;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+    color: red;
+    margin-top: 14px;
+}
+@keyframes cbWWSx{
+    0% {
+    top: 100%;
+    visibility: visible;
+}
+10% {
+    top: 0px;
+}
+20% {
+    top: -100%;
+    visibility: hidden;
+}
+100% {
+    top: 100%;
+    visibility: hidden;
+}
+}
+.d-input input {
+    width: 300px;
+    padding: 10px;
+    margin: 20px 0;
+}
+.d-input{
+    position: relative;
+}
+.s-label {
+    position: absolute;
+    top: 30px;
+    left: 19px;
+    transition: all 0.3s;
+}
+.d-input input:focus + .s-label{
+    top: 12px;
+    background: #fff;
+    color: #000;
+}
+</style>
+<body>
+    
+    <div class="d-input">
+    <input type="search" name="" id=""  >
+    <!-- <label for="" class="s-label">Search</label> -->
+    
+    <div class="SearchBar__AnimationWrapper-sc-16lps2d-1 iJnYYS">
+        <div id="animationText-1" class="SearchBar__AnimationText-sc-16lps2d-2 bdBtSc">Search "milk"</div>
+        <div id="animationText-2" class="SearchBar__AnimationText-sc-16lps2d-2 bdBtSc">Search "bread"</div>
+        <div id="animationText-3" class="SearchBar__AnimationText-sc-16lps2d-2 bdBtSc">Search "sugar"</div>
+        <div id="animationText-4" class="SearchBar__AnimationText-sc-16lps2d-2 bdBtSc">Search "butter"</div>
+        <div id="animationText-5" class="SearchBar__AnimationText-sc-16lps2d-2 bdBtSc">Search "paneer"</div>
+        <div id="animationText-6" class="SearchBar__AnimationText-sc-16lps2d-2 bdBtSc">Search "chocolate"</div>
+        <div id="animationText-7" class="SearchBar__AnimationText-sc-16lps2d-2 bdBtSc">Search "curd"</div>
+        <div id="animationText-8" class="SearchBar__AnimationText-sc-16lps2d-2 bdBtSc">Search "curd"</div>
+        <div id="animationText-9" class="SearchBar__AnimationText-sc-16lps2d-2 bdBtSc">Search "curd"</div>
+    </div>
+</div>
+</body>
+
+</html>

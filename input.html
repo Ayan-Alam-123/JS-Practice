@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Data</title>
+</head>
+<body>
+<div class="demo" id="demo-1">helo</div>
+<div class="demo" id="demo-2">helo</div>
+<script>
+    const deMo1 = document.getElementById('demo-1');
+    const deMo2 = document.getElementById('demo-2');
+    deMo1.addEventListener('click', function(){
+        deMo2.classList.add('dd');
+       
+deMo2.addEventListener('click', function(){
+            deMo2.classList.remove('dd')
+           })
+        
+    })
+
+</script>
+
+    <!-- <input type="text" id="demo-1">
+    <input type="submit" id="demo-btn">
+     <button id="demo-btn">Submit</button>
+    <script>
+        const inputData = document.getElementById('demo-1').value;
+        const btn = document.getElementById('demo-btn')
+        btn.addEventListener('click', function(){
+            console.log(inputData)
+        })
+    </script> -->
+
+    <!-- <input type="text" id="input"/>
+    <button id="btn">Submit</button>
+    <script>
+        let value = document.getElementById("input")
+        value.addEventListener("keydown", function(e){
+            console.log(e.target.value)
+        })
+    </script> -->
+    
+   
+
+</body>
+</html>
